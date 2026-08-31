@@ -1,4 +1,4 @@
-### Documentation Listy
+### Listy Documentation
 
-- [Accueil](Home)
-- [Installer Listy en production](Installer-Listy-en-production)
+- [Home](Home)
+- [Install Listy in production](Install-Listy-in-production)

@@ -1,14 +1,13 @@
-# Documentation de Listy
+# Listy Documentation
 
-Bienvenue dans la documentation de Listy.
+Welcome to the Listy documentation.
 
 ## Guides
 
-- [Installer Listy en production](Installer-Listy-en-production) : déployer
-  Listy avec Docker Compose, HTTPS, PostgreSQL et SuperTokens.
+- [Install Listy in production](Install-Listy-in-production): deploy Listy
+  with Docker Compose, HTTPS, PostgreSQL, and SuperTokens.
 
-## À propos de Listy
+## About Listy
 
-Listy est une application auto-hébergée de listes de courses partagées. Elle
-est pensée pour être installée comme une application web progressive (PWA) et
-utilisée avant tout depuis un mobile.
+Listy is a self-hosted shared shopping-list application. It is designed to be
+installed as a Progressive Web App (PWA) and used primarily on mobile devices.
